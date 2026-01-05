@@ -1,0 +1,49 @@
+.navbar-nav .nav-link {
+  color: #666;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 10px 15px;
+}
+
+.navbar-nav .nav-link.active {
+  color: #000 !important;
+  font-weight: bold;
+}
+
+.hero-section {
+  height: 400px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+
+.banner-section {
+  height: 250px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+}
+
+.location-card {
+  transition: transform 0.3s;
+  border-radius: 0;
+}
+
+.location-card:hover {
+  transform: translateY(-5px);
+}
+
+.card-img-top {
+  border-radius: 0;
+  height: 180px;
+  object-fit: cover;
+}
+
+.table {
+  border-top: 2px solid #333;
+}
